@@ -1,64 +1,53 @@
-# Olá, eu sou o Diego Alecho Requena 👋
+<div align="center">
 
-Desenvolvedor Full-Stack especializado em **sistemas agropecuários**, com foco em Python, Django e arquitetura de software.  
-Fundador e desenvolvedor principal do **ReproSense** — plataforma de gestão reprodutiva bovina com foco em rastreabilidade, automação e escalabilidade.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:FF2D87,50:8B5CF6,100:3B82F6&text=Diego%20Requena&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Fundador%20e%20CTO%20da%20EvoSci&descAlignY=58&descSize=20" alt="Diego Requena, Fundador e CTO da EvoSci" width="100%" />
 
-Também trabalho com **IA aplicada**, automação de fluxos e integração de agentes para acelerar desenvolvimento, análise de dados e operação de sistemas.
+<a href="https://evosci.com.br">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=FF2D87&center=true&vCenter=true&width=720&lines=Software+para+reprodu%C3%A7%C3%A3o+animal;Eventos+cient%C3%ADficos+e+revistas;Gest%C3%A3o+de+servi%C3%A7os;Python+%C2%B7+Django+%C2%B7+PostgreSQL" alt="Software para reprodução animal, eventos científicos e gestão de serviços" />
+</a>
 
----
+<a href="https://evosci.com.br"><img src="https://img.shields.io/badge/evosci.com.br-0B0B14?style=for-the-badge&logo=googlechrome&logoColor=FF2D87" alt="evosci.com.br" /></a>
+<a href="https://www.linkedin.com/in/direquena/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:direquena.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
-## 💻 Um pouco sobre mim
+</div>
 
-- 🚀 Fundador e desenvolvedor principal do **ReproSense**, liderando arquitetura, deploy e evolução do produto
-- 🐄 Especializado em sistemas para o **agronegócio** — gestão reprodutiva, rastreabilidade e controle de rebanho
-- 🧠 Aplico **IA e automação** para otimizar processos e fluxos de trabalho
-- ⚙️ Trabalho com **Linux, Docker, PostgreSQL, Nginx e SSH** no dia a dia
+## Sobre
 
----
+Sou fundador e CTO da **[EvoSci](https://evosci.com.br)**, onde construo software para quem trabalha com ciência aplicada: centrais de reprodução animal, laboratórios, congressos e revistas científicas.
 
-## 🛠️ Stack Tecnológica
+Passei três anos na IMV Technologies, acompanhando de perto a rotina de quem trabalha com reprodução animal. Hoje desenvolvo os sistemas que eu via faltar nesse dia a dia.
 
-| Camada | Tecnologias |
+Meu foco são aplicações com muitos formulários e muitos dados, integradas a equipamentos de laboratório, onde o erro custa caro e o sistema precisa se adaptar à rotina, não o contrário.
+
+## Produtos
+
+| Produto | O que faz |
 | :--- | :--- |
-| **Linguagens** | Python, TypeScript, JavaScript, SQL |
-| **Frameworks** | Django, React, Node.js, Tailwind CSS |
-| **Infra & DevOps** | PostgreSQL, Docker, Linux, Nginx, Git |
-| **IA & Automação** | LLMs, automação com agentes, Deep Learning |
+| **ReproSense** | Gestão da produção de sêmen em centrais de reprodução animal (suínos, equinos, bovinos, entre outras espécies), com rastreabilidade por QR code e integração com equipamentos de laboratório |
+| **Ticket Flow** | Gestão de chamados de atendimento técnico |
+| **Auto Flow** | Gestão de oficina mecânica, com acompanhamento do serviço pelo cliente via link |
+| **EvoSci Eventos** | Plataforma para eventos científicos |
+| **EvoSci Journals** | Publicação científica |
+| **Tradução Simultânea** | Tradução ao vivo |
 
----
+> A maior parte do meu código está em repositórios privados, por ser de produtos e clientes.
 
-## 📂 Projetos e Experiência
+## Stack
 
-### **ReproSense**
-Fundei e lidero o desenvolvimento de uma plataforma completa para gestão pecuária e reprodutiva. O sistema cobre controle de rebanho, rastreabilidade de matrizes e reprodutores, protocolos reprodutivos e geração de relatórios — com foco em padronização, confiabilidade operacional e experiência do usuário.
-
-### **Migração e estruturação de dados**
-Experiência com migração de grandes volumes de dados históricos e reestruturação de sistemas legados para infraestrutura baseada em **PostgreSQL**.
-
-### **IA aplicada ao desenvolvimento**
-Integração de **LLMs**, automação de tarefas técnicas e workflows com agentes para acelerar processos de desenvolvimento e análise.
-
----
-
-## 🔗 Conecte-se comigo
-
-<p align="left">
-  <a href="https://requena.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/diego-requena-8a4863164/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/direquena/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:direquena.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,linux,nginx,git&perline=8" alt="Python, Django, PostgreSQL, Redis, Docker, Linux, Nginx, Git" />
+<br />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,tailwind&perline=8" alt="TypeScript, JavaScript, React, Node.js, Tailwind CSS" />
 </p>
 
----
+| Área | Tecnologias |
+| :--- | :--- |
+| **Back-end** | Python, Django, Django REST Framework, Channels |
+| **Dados** | PostgreSQL, Redis, migração de sistemas legados |
+| **Front-end** | TypeScript, JavaScript, React, Tailwind CSS |
+| **Infra** | Docker, Linux, Nginx, Git |
+| **Integrações** | Equipamentos de laboratório (serial, Modbus/RS485), impressoras de etiquetas, leitores de código de barras |
+| **IA** | LLMs e automação com agentes aplicados ao desenvolvimento |
 
-<div align="center">
-  <i>"Transformando lógica complexa em sistemas eficientes, confiáveis e escaláveis."</i>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:3B82F6,50:8B5CF6,100:FF2D87" alt="" width="100%" />
